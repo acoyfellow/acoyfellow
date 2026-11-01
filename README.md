@@ -6,13 +6,13 @@ I build small tools for AI agents: memory, sandboxes, proof, control surfaces, b
 
 ## new this month
 
-- [**write-judge**](https://github.com/acoyfellow/write-judge): your coding agent can't delete the test to make it pass. A Pi extension; a small yes/no model judges every edit before it lands. `pi install git:github.com/acoyfellow/write-judge`
-- [**coil**](https://coil.coey.dev): one thread, one agent, one computer. Pi Durable and a Cloudflare Container in one Durable Object.
-- [**skin**](https://github.com/acoyfellow/skin): an app that rewrites its own code while you use it, and can't brick itself.
-- [**tardigrade**](https://github.com/acoyfellow/tardigrade): an agent you can kill, and it comes back. Pi Durable + Durable Objects + Artifacts.
-- [**hark**](https://hark.coey.dev): a voice you talk to. No chat box. Deepgram Flux hears, Workers AI thinks, and it speaks back.
-- [**odds**](https://odds.coey.dev): ask for odds, not prose. Clef decision models in Pi codemode.
-- [**chat-ax**](https://github.com/acoyfellow/chat-ax): a shared team chat room with a durable fleet of AI agents, on your own Cloudflare account.
+- [**teeth**](https://github.com/acoyfellow/teeth): a gate is only proof if it can fail. Plants small bugs in the code you changed and counts how many your tests catch. Includes an A/B where a one-line nudge beat the mutation check on cost.
+- [**tether**](https://github.com/acoyfellow/tether): do agents' Cloudflare writes actually land? 4 of 54 real ones claimed as done had not, and the API said ok every time. Frozen contract, hand labels, receipts.
+- [**pi-frugal**](https://github.com/acoyfellow/pi-frugal): a Pi extension that cuts model cost without changing what the agent can do. Stops long sleeps and unbounded gate runs; judges shell code, not text.
+- [**marionette**](https://github.com/acoyfellow/marionette): hard ideas you can poke. Hand-wired circuits, replayable bit for bit.
+- [**accrete**](https://github.com/acoyfellow/accrete): your coding agents build each npm tool once, then run it with no container.
+- [**porch**](https://github.com/acoyfellow/porch): your cmux sidebar on your phone.
+- [**pi-draft**](https://github.com/acoyfellow/pi-draft): a Pi extension that lets the agent work in a scratch git worktree.
 
 ## operating environments
 
@@ -64,6 +64,31 @@ I build small tools for AI agents: memory, sandboxes, proof, control surfaces, b
 - [**jido-cartographer**](https://github.com/acoyfellow/jido-cartographer): map a public GitHub repo with one Jido agent per source file, on the BEAM.
 - [**benchmarks**](https://github.com/acoyfellow/benchmarks): tool-calling reliability and latency tracking for Workers AI models.
 - [**lower**](https://github.com/acoyfellow/lower): one floor lower each experiment, from JavaScript to the math inside models. Claims and receipts.
+
+## experiments & research
+
+- [**grounding-sandbox**](https://github.com/acoyfellow/grounding-sandbox): probes that check an agent's claims against the real system instead of trusting its words.
+- [**swarm-research**](https://github.com/acoyfellow/swarm-research): can a full Pi agent session run on Cloudflare, cheaply, at fleet scale? Notes and spikes.
+- [**pantry-research**](https://github.com/acoyfellow/pantry-research): can agents on different harnesses coordinate through a shared recipe store?
+- [**tenon**](https://github.com/acoyfellow/tenon): five agent apps, nine shared rules, and who breaks which.
+- [**exhaust-bakeoff**](https://github.com/acoyfellow/exhaust-bakeoff): code is liquid. Specify a behavior precisely, and many implementations can be raced against it.
+- [**backwards**](https://github.com/acoyfellow/backwards): compile a destination into experiments and proof before writing the plan.
+- [**manyface**](https://github.com/acoyfellow/manyface): race incompatible builders and hostile reviewers in isolation.
+- [**gatemine**](https://github.com/acoyfellow/gatemine): turn review corrections that keep recurring into mechanical gates.
+- [**loopup**](https://github.com/acoyfellow/loopup): backwards, temper, deja, manyface and airdesk joined into one loop.
+- [**airdesk**](https://github.com/acoyfellow/airdesk): ambient agency with physical authority, so agents need neither chat supervision nor broad keys.
+- [**amber-accrete**](https://github.com/acoyfellow/amber-accrete): kept plans. A model writes an agent plan once, and later runs replay it.
+- [**agent-queue-ui**](https://github.com/acoyfellow/agent-queue-ui): when several people direct one agent, how should their prompts be routed?
+- [**anvil**](https://github.com/acoyfellow/anvil): one SceneSpec, one Svelte 5 component, two renderers.
+- [**loca**](https://github.com/acoyfellow/loca): notes on the best open-weight models you can run locally.
+- [**customer0**](https://github.com/acoyfellow/customer0): text-only index of spikes at [customer0.dev](https://customer0.dev).
+- [**write-judge**](https://github.com/acoyfellow/write-judge): your coding agent can't delete the test to make it pass. A Pi extension; a small yes/no model judges every edit before it lands. `pi install git:github.com/acoyfellow/write-judge`
+- [**coil**](https://coil.coey.dev): one thread, one agent, one computer. Pi Durable and a Cloudflare Container in one Durable Object.
+- [**skin**](https://github.com/acoyfellow/skin): an app that rewrites its own code while you use it, and can't brick itself.
+- [**tardigrade**](https://github.com/acoyfellow/tardigrade): an agent you can kill, and it comes back. Pi Durable + Durable Objects + Artifacts.
+- [**hark**](https://hark.coey.dev): a voice you talk to. No chat box. Deepgram Flux hears, Workers AI thinks, and it speaks back.
+- [**odds**](https://odds.coey.dev): ask for odds, not prose. Clef decision models in Pi codemode.
+- [**chat-ax**](https://github.com/acoyfellow/chat-ax): a shared team chat room with a durable fleet of AI agents, on your own Cloudflare account.
 
 ## agent tools
 
@@ -197,7 +222,7 @@ Extensions for [Pi](https://github.com/earendil-works/pi-coding-agent), the codi
 - [**zoo**](https://zoo.coey.dev): a shared world where each creature runs JavaScript a model wrote from one sentence.
 - [**terra**](https://github.com/acoyfellow/terra): a multiplayer 3D terrain playground on Workers, Svelte, three.js, and Durable Objects.
 - [**oven**](https://github.com/acoyfellow/oven): chat a 3D game into existence on Cloudflare.
-- [**food-court**](https://github.com/acoyfellow/food-court): multiplayer food games on Workers + Durable Objects. One repo, many stalls.
+- [**robot-pottery**](https://github.com/acoyfellow/robot-pottery): a playful clay robot maker for kids 10 and under.
 
 ## running
 
