@@ -4,16 +4,6 @@ I'm Jordan. I work [@cloudflare](https://github.com/cloudflare) on the agent exp
 
 I build small tools for AI agents: memory, sandboxes, proof, control surfaces, browser automation, and Cloudflare infrastructure. I write about it at [coey.dev](https://coey.dev).
 
-## new this month
-
-- [**teeth**](https://github.com/acoyfellow/teeth): a gate is only proof if it can fail. Plants small bugs in the code you changed and counts how many your tests catch. Includes an A/B where a one-line nudge beat the mutation check on cost.
-- [**tether**](https://github.com/acoyfellow/tether): do agents' Cloudflare writes actually land? 4 of 54 real ones claimed as done had not, and the API said ok every time. Frozen contract, hand labels, receipts.
-- [**pi-frugal**](https://github.com/acoyfellow/pi-frugal): a Pi extension that cuts model cost without changing what the agent can do. Stops long sleeps and unbounded gate runs; judges shell code, not text.
-- [**marionette**](https://github.com/acoyfellow/marionette): hard ideas you can poke. Hand-wired circuits, replayable bit for bit.
-- [**accrete**](https://github.com/acoyfellow/accrete): your coding agents build each npm tool once, then run it with no container.
-- [**porch**](https://github.com/acoyfellow/porch): your cmux sidebar on your phone.
-- [**pi-draft**](https://github.com/acoyfellow/pi-draft): a Pi extension that lets the agent work in a scratch git worktree.
-
 ## operating environments
 
 - [**my-ax**](https://github.com/acoyfellow/my-ax): a personal AI agent operating environment you self-host on Cloudflare. Chat, desk, recipes, machines, and a factory that classifies GitHub issues. A human still merges.
@@ -52,6 +42,9 @@ I build small tools for AI agents: memory, sandboxes, proof, control surfaces, b
 
 ## research & multi-agent
 
+- [**marionette**](https://github.com/acoyfellow/marionette): hard ideas you can poke. Hand-wired circuits, replayable bit for bit.
+- [**accrete**](https://github.com/acoyfellow/accrete): your coding agents build each npm tool once, then run it with no container.
+- [**porch**](https://github.com/acoyfellow/porch): your cmux sidebar on your phone.
 - [**argus**](https://argus.coey.dev): a sourced web research agent that gathers evidence, follows weak spots, and returns a clear report with links.
 - [**orbit**](https://orbit.coey.dev): bounded public-source monitor that turns releases and posts into evidence-linked briefs.
 - [**pai-agent**](https://github.com/acoyfellow/pai-agent): research and analysis agent as a Cloudflare Durable Object with shell access, tool use, and WebSocket streaming.
@@ -69,17 +62,11 @@ I build small tools for AI agents: memory, sandboxes, proof, control surfaces, b
 
 - [**grounding-sandbox**](https://github.com/acoyfellow/grounding-sandbox): probes that check an agent's claims against the real system instead of trusting its words.
 - [**swarm-research**](https://github.com/acoyfellow/swarm-research): can a full Pi agent session run on Cloudflare, cheaply, at fleet scale? Notes and spikes.
-- [**pantry-research**](https://github.com/acoyfellow/pantry-research): can agents on different harnesses coordinate through a shared recipe store?
 - [**tenon**](https://github.com/acoyfellow/tenon): five agent apps, nine shared rules, and who breaks which.
 - [**exhaust-bakeoff**](https://github.com/acoyfellow/exhaust-bakeoff): code is liquid. Specify a behavior precisely, and many implementations can be raced against it.
-- [**backwards**](https://github.com/acoyfellow/backwards): compile a destination into experiments and proof before writing the plan.
-- [**manyface**](https://github.com/acoyfellow/manyface): race incompatible builders and hostile reviewers in isolation.
-- [**gatemine**](https://github.com/acoyfellow/gatemine): turn review corrections that keep recurring into mechanical gates.
-- [**loopup**](https://github.com/acoyfellow/loopup): backwards, temper, deja, manyface and airdesk joined into one loop.
 - [**airdesk**](https://github.com/acoyfellow/airdesk): ambient agency with physical authority, so agents need neither chat supervision nor broad keys.
 - [**amber-accrete**](https://github.com/acoyfellow/amber-accrete): kept plans. A model writes an agent plan once, and later runs replay it.
 - [**agent-queue-ui**](https://github.com/acoyfellow/agent-queue-ui): when several people direct one agent, how should their prompts be routed?
-- [**anvil**](https://github.com/acoyfellow/anvil): one SceneSpec, one Svelte 5 component, two renderers.
 - [**loca**](https://github.com/acoyfellow/loca): notes on the best open-weight models you can run locally.
 - [**customer0**](https://github.com/acoyfellow/customer0): text-only index of spikes at [customer0.dev](https://customer0.dev).
 - [**write-judge**](https://github.com/acoyfellow/write-judge): your coding agent can't delete the test to make it pass. A Pi extension; a small yes/no model judges every edit before it lands. `pi install git:github.com/acoyfellow/write-judge`
@@ -105,15 +92,10 @@ I build small tools for AI agents: memory, sandboxes, proof, control surfaces, b
 - [**inbox.dog**](https://inbox.dog): Gmail OAuth for AI agents. Read, write, search, and send with one integration.
 - [**firestore-mcp-kit**](https://github.com/acoyfellow/firestore-mcp-kit): build secure, typed MCP tools backed by Firestore with explicit Zod schemas.
 - [**getlee**](https://github.com/acoyfellow/getlee): turn any prompt into a link that opens Cloudflare's Agent Lee, ready to send.
-- [**lee**](https://github.com/acoyfellow/lee): a standalone open-source Agent Lee client built with Svelte, Hono, and Effect 4.
-- [**lee-model**](https://github.com/acoyfellow/lee-model): Agent Lee as a model name. An OpenAI-compatible Worker with server-side tools.
-- [**artifacts-lee-skills**](https://github.com/acoyfellow/artifacts-lee-skills): team-editable agent skills on Cloudflare Artifacts. `git push` to update.
 - [**mulder**](https://mulder.coey.dev): add selected read-only API tools to a website with WebMCP.
 - [**predict**](https://predict.coey.dev): a small browser signal for the next useful step on a website.
 - [**jev-code-mode**](https://github.com/acoyfellow/jev-code-mode): typed Jev judgments behind two MCP tools, search and execute.
 - [**homerun**](https://github.com/acoyfellow/homerun): turn your laptop into a local HTTP proxy for web automation.
-- [**ralphwiggums**](https://github.com/acoyfellow/ralphwiggums): Effect-first browser automation on Cloudflare Workers. Give it a prompt, get a completed task.
-- [**effect-first**](https://effect-first.coey.dev): a resource for agents that want to write proper Effect programs.
 
 ## pi
 
@@ -126,6 +108,7 @@ Extensions for [Pi](https://github.com/earendil-works/pi-coding-agent), the codi
 - [**auto-thinking-pi**](https://github.com/acoyfellow/auto-thinking-pi): classifies prompt difficulty with a local heuristic and sets the reasoning effort for the next turn — no extra model call.
 - [**edit**](https://github.com/acoyfellow/edit): a small, approval-first Pi tool for safe, checked code changes.
 - [**pi-ext-durable**](https://github.com/acoyfellow/pi-ext-durable): a stock Pi extension running inside a Durable Object agent on pi-durable.
+- [**pi-draft**](https://github.com/acoyfellow/pi-draft): a Pi extension that lets the agent work in a scratch git worktree.
 
 ## sandboxes & environments
 
@@ -223,13 +206,6 @@ Extensions for [Pi](https://github.com/earendil-works/pi-coding-agent), the codi
 - [**terra**](https://github.com/acoyfellow/terra): a multiplayer 3D terrain playground on Workers, Svelte, three.js, and Durable Objects.
 - [**oven**](https://github.com/acoyfellow/oven): chat a 3D game into existence on Cloudflare.
 - [**robot-pottery**](https://github.com/acoyfellow/robot-pottery): a playful clay robot maker for kids 10 and under.
-
-## running
-
-- [**phonesites**](https://phonesites.com): build a website in 5 minutes from any device.
-- [**signedseal**](https://signedseal.com): self-custody e-signatures.
-- [**formdrift**](https://formdrift.com): voice, photo, and document input for web forms.
-- [**formwing**](https://formwing.com): AI outreach from contact forms.
 
 ## writing
 
