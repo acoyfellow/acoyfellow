@@ -1,5 +1,7 @@
 # hello (new) world
 
+[![hello (new) world: a synthwave banner rendered by cloudterm, 0 canvas](hello-new-world.gif)](https://github.com/acoyfellow/cloudterm)
+
 I'm Jordan. I work [@cloudflare](https://github.com/cloudflare) on the agent experience team.
 
 I build small tools for AI agents: memory, sandboxes, proof, control surfaces, browser automation, and Cloudflare infrastructure. I write about it at [coey.dev](https://coey.dev).
