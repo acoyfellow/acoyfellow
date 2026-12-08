@@ -1,7 +1,5 @@
 # hello (new) world
 
-[![hello (new) world: a synthwave banner rendered by cloudterm, 0 canvas](hello-new-world.gif)](https://github.com/acoyfellow/cloudterm)
-
 <a href="https://hello.customer0.dev/click"><img src="https://hello.customer0.dev/screen.svg" alt="live shared terminal: click count and recent clicks" width="720"></a>
 
 [![click me](https://hello.customer0.dev/button.svg)](https://hello.customer0.dev/click)
